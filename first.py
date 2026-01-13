@@ -1,1 +1,1 @@
-print("Hello world")
+print("Group 1")
